@@ -7,7 +7,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/lightstep/varopt"
+	"github.com/lightstep/varopt/varopt"
 	"github.com/lightstep/varopt/simple"
 	"github.com/stretchr/testify/require"
 )

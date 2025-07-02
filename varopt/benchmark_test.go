@@ -21,7 +21,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/lightstep/varopt"
+	"github.com/lightstep/varopt/varopt"
 )
 
 func normValue(rnd *rand.Rand) float64 {

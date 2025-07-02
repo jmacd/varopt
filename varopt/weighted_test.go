@@ -7,7 +7,7 @@ import (
 	"math"
 	"math/rand"
 
-	"github.com/lightstep/varopt"
+	"github.com/lightstep/varopt/varopt"
 )
 
 type packet struct {
